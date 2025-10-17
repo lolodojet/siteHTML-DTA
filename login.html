@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Cadastro</title>
+
+    <script>
+        function validarSenha() {
+            var email = document.getElementById("email").value;
+            var senha = document.getElementById("senha").value;
+
+            if (email == "") {
+                alert("Preencha todos os campos para logar!");
+                return false;
+            }
+
+            if (senha == "") {
+                alert("Preencha todos os campos para logar!");
+                return false;
+            }
+
+            alert("Login realizado com sucesso!");
+            window.location.href = "home.html";
+            return false;
+        }
+
+    </script>
+
+</head>
+
+<body>
+    <header>
+    <nav id="header">
+        <a href="home.html">
+            <img src="img/logooficial.png" class="logo-img" alt="logo">
+        </a>
+
+        <div class="header-right">
+            <ul class="nav-list">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+            </ul>
+            <a href="carrinho.html" class="login-link">
+                <img src="img/icons8-carrinho-60 (1).png" width="35" alt="login">
+            </a>
+        </div>
+    </nav>
+</header>
+    <fieldset>
+        <h1 id="bosch">AlmaPet</h1>
+        <h1 id="login">Login</h1>
+
+        <form onsubmit="return validarSenha()">
+
+            <label id="email" for="email">Email:</label>
+            <input id="inputEmail" type="text" placeholder="Insira seu email">
+
+            <label id="senha" for="senha">Senha:</label>
+            <input id="inputSenha" type="password" id="senha" placeholder="Insira sua senha">
+            <button id="logar" type="submit">Entrar</button>
+        </form>
+
+    </fieldset>
+
+    <p>Não tem uma conta?
+        <a href="cadastro.html" target="_blank">Fazer cadastro</a>
+    </p>
+ 
+</body>
+</html>
